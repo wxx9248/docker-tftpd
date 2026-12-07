@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 LABEL maintainer="wxx9248 <wxx9248@wxx9248.top>"
 
 RUN apk add --update --no-cache tftp-hpa
